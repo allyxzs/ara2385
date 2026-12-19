@@ -14,7 +14,9 @@ Observe luz natural, ventilação e acesso a serviços cotidianos.
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2385/actions).
 
